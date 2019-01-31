@@ -1,4 +1,4 @@
-* [Shiny Apps]( www.shinyapps.io) - specifically for R based applications; free version available.
+* [Shiny Apps](https://www.shinyapps.io) - specifically for R based applications; free version available.
 shinyapps.io is a self-service platform that makes it easy for you to share your shiny applications on the web in just a few minutes. Many customers use shinyapps.io to prove out some concepts, build out a prototype, or just run it for a short period of time for their own purposes, while others are using it as a core component of their analytical offerings within a larger online property.
 The service runs in the cloud on shared servers that are operated by RStudio. Each application is self-contained and operates on either data that is uploaded with the application, or data that the code pulls from third-party data stores, such as databases or web services.
 * [Heroku](https://www.heroku.com/)- Heroku is a platform as a service (PaaS) that enables developers to build, run, and operate applications entirely in the cloud
