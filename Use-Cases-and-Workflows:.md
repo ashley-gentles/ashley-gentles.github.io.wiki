@@ -1,3 +1,7 @@
+## Use Cases:
+The use case diagram is a work in progress, so check out [this link](https://creately.com/app/?diagID=hnxarqrs1#) to view it.
+
+## Workflows
 _Purple indicates user action, orange indicates application action_
 
 Users will be able to:
