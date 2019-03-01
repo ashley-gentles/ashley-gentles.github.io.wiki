@@ -5,3 +5,4 @@ Tutorials, important info, other relevant links.
 * [Working with spatial data in R](https://geocompr.robinlovelace.net/adv-map.html)`
 * [Shiny + Leaflet (mapping library)](https://rstudio.github.io/leaflet/shiny.html)
 * [Shiny + Leaflet blog tutorial](https://www.datascience.com/blog/beginners-guide-to-shiny-and-leaflet-for-interactive-mapping)
+* [Licensing ](https://choosealicense.com/licenses/mit/)
