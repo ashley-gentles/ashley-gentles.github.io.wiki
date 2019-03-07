@@ -6,3 +6,7 @@ Tutorials, important info, other relevant links.
 * [Shiny + Leaflet (mapping library)](https://rstudio.github.io/leaflet/shiny.html)
 * [Shiny + Leaflet blog tutorial](https://www.datascience.com/blog/beginners-guide-to-shiny-and-leaflet-for-interactive-mapping)
 * [Licensing ](https://choosealicense.com/licenses/mit/)
+
+Notes from [Shiny general info](http://shiny.rstudio.com/articles/shinyapps.html)
+* It is possible to have more than one instance of an application. This situation means that multiple instances of an application do not share a local filesystem. A file written to one instance will not be available to another instance.
+* You can use the rsconnect::showLogs() function to show the log messages of a deployed application. 
