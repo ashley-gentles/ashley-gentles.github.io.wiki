@@ -10,3 +10,8 @@ Tutorials, important info, other relevant links.
 Notes from [Shiny general info](http://shiny.rstudio.com/articles/shinyapps.html)
 * It is possible to have more than one instance of an application. This situation means that multiple instances of an application do not share a local filesystem. A file written to one instance will not be available to another instance.
 * You can use the rsconnect::showLogs() function to show the log messages of a deployed application. 
+
+Basic things, like downloading and extracting a transit feed:
+[download a file](https://www.rdocumentation.org/packages/utils/versions/3.5.2/topics/download.file)
+
+R + GTFS short [tutorial](https://www.dfsnow.me/post/r-gtfs-feeds/)
