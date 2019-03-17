@@ -18,3 +18,5 @@ R + GTFS short [tutorial](https://www.dfsnow.me/post/r-gtfs-feeds/)
 
 Caching / persistent data storage-> must be done using external service, not native on shinyapps.io servers.
 [Caching Notes](https://shiny.rstudio.com/articles/persistent-data-storage.html)
+
+Goals: organize project repo + good documentation, with example [here](https://github.com/daattali/ddpcr)
