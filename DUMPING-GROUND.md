@@ -20,3 +20,4 @@ Caching / persistent data storage-> must be done using external service, not nat
 [Caching Notes](https://shiny.rstudio.com/articles/persistent-data-storage.html)
 
 Goals: organize project repo + good documentation, with example [here](https://github.com/daattali/ddpcr)
+https://shiny.rstudio.com/articles/plot-caching.html
