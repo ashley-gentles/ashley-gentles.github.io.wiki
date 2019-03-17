@@ -15,3 +15,6 @@ Basic things, like downloading and extracting a transit feed:
 [download a file](https://www.rdocumentation.org/packages/utils/versions/3.5.2/topics/download.file)
 
 R + GTFS short [tutorial](https://www.dfsnow.me/post/r-gtfs-feeds/)
+
+Caching / persistent data storage-> must be done using external service, not native on shinyapps.io servers.
+[Caching Notes](https://shiny.rstudio.com/articles/persistent-data-storage.html)
