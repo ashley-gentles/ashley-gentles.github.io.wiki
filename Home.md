@@ -15,7 +15,9 @@ Other notes:
 The plots are static, on a white background. I want the maps to be interactive, like something the user can scroll around. The GTFS data objects include shape data and latitude and longitude positions, so later I'll work on layering this on top of map graphics.
 
 Goals for the upcoming week (4/1 - 4/5) :
-* Create modules for the data pipeline
+* Create UI and data management modules
+* * For UI, try to run through the process of searching for a city
+* * For data management, draft process of downloading and storing a GTFS feed; decide what kind of storage is necessary for app.
 
 
 ### March 22 (weekly meeting w/ Prof Wong)
