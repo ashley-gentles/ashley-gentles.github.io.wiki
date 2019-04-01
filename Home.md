@@ -1,5 +1,23 @@
 Welcome to the TransitMaps wiki!
 Activity Log:
+### March 29 (no meeting)
+Wrote a really short script to download a zipped GTFS feed and plot the basic stats that tidytransit can calculate.
+Some observations:
+* Small feeds, like Fort Collins, Colorado, are only 14 Mb large and download in a few seconds. Houston is much larger, at 144.3 Mb, and the time it takes to download the feed is noticeably longer. 
+* I was able to plot the Houston feed on a map with very little issue, however, the data for Fort Collins is not formatted in a way that is compatible with the default processing function. I'm not exactly sure what the error means, but I assume this means I'll have to do some preprocessing steps for some feeds before they can be used. 
+
+After I tested out this script, I tried to transfer my work to a Shiny App that I could deploy locally on my computer. 
+I immediately ran into an issue here: read_gtfs, the function used to download a GTFS feed from a URL and store it as an R data object, is failing when it attempts to unzip a file stored in a temporary directory. Some questions I have after  encountering this error:
+
+* Should my first priority be developing a local or remote storage system (cache control)?
+* Maybe this problem is a result of my project being stored in a Git folder on my machine? I made a copy of the project in a folder outside my Git repo and I could successfully generate and display a plot.
+Other notes: 
+The plots are static, on a white background. I want the maps to be interactive, like something the user can scroll around. The GTFS data objects include shape data and latitude and longitude positions, so later I'll work on layering this on top of map graphics.
+
+Goals for the upcoming week (4/1 - 4/5) :
+* Create modules for the data pipeline
+
+
 ### March 22 (weekly meeting w/ Prof Wong)
 Even though app instances do not share data, they can share a common database, so for now we'll try integrating a database into the application. 
 For changes to the use case diagram: separate data management system into data acquisition and data retrieval use cases.
