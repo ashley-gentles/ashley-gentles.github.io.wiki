@@ -1,5 +1,31 @@
 Welcome to the TransitMaps wiki!
 Activity Log:
+### April 12 
+Code:
+Features: are all of the outlined features there?
+Architecture: Does the architecture look the way that you planned it to? It's possible that you might be mid-process by the end of the timeline, so the architecture might not be reflected.
+
+Documentation:
+User manual: is the documentation comprehensive for a user (non-engineer)?
+Find a layperson, see if they can understand the documentation.
+Internal Documentation:
+Architecture manual - documentation to help someone understand what the application is, how it works, why design choices were made
+Find a second opinion: am I articulating my choices in a way that someone else can understand?
+
+User Testing:
+Find appropriate users: this project doesn't really require prior knowledge. Testing with a cs major vs a philosophy major yields very different results
+Be careful about biasing user:
+Ex: be careful about how much you're coaching the user. Try not to tell them exactly what to do at every step of the way. Hand them the manual, then give them a task, and let them attempt it.
+
+TEST WITH AN OLDER PERSON.
+
+Take some time, do some planning:
+Will you have time do everything? probably not.
+Decide what is enough for each feature (documentation included)
+
+Next week: **focus on documentation**
+Documentation drives development. Ground yourself.
+
 ### March 29 (no meeting)
 Wrote a really short script to download a zipped GTFS feed and plot the basic stats that tidytransit can calculate.
 Some observations:
