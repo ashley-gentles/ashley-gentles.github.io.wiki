@@ -2,9 +2,9 @@ User Manual:
 Objective:
      The goal of this tool is to identify regions of a city where 'frequent' public transit is available. Frequency describes how often buses pass by the stops on their routes,  and it determines how much time passengers spend waiting to get to their destination. This application analyzes the schedule of each bus route,  then visualizes the frequency information on a map. 
 How-to
-Applications / example narratives
-Limitations / Bugs
-Glossary
+Applications / example narratives  
+Limitations / Bugs  
+Glossary  
 
 
 Hours of Service: Describes the days of the week and hours of the day that a particular bus route is in service. 
@@ -14,7 +14,7 @@ This includes:
 
     Bus stops
     Bus routes (collection of stops) 
-    Schedules ( when bus on route arrives at a stop) 
+    Schedules (when bus on route arrives at a stop) 
 
 Transit Agency: Organization that provides public transportation services to a region. An agency can serve multiple cities at a time,  and a city may be served by multiple agencies.
 Wait time: also called headway, wait time describes the average amount of time that transit riders will spend waiting for a bus to arrive at their stop on a route. 
