@@ -1,6 +1,6 @@
 User Manual:  
 Objective:
-     The goal of this tool is to identify regions of a city where 'frequent' public transit is available. Frequency describes how often buses pass by the stops on their routes,  and it determines how much time passengers spend waiting to get to their destination. This application analyzes the schedule of each bus route,  then visualizes the frequency information on a map. 
+     The goal of this tool is to identify regions of a city where 'frequent' public transit is available. Frequency describes how often buses pass by the stops on their routes,  and it determines how much time passengers spend waiting to get to their destination. This application analyzes the schedule of each bus route,  then visualizes the frequency information on a map.   
 How-to
 Applications / example narratives  
 Limitations / Bugs  
