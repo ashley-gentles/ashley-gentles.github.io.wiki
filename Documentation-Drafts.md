@@ -16,10 +16,7 @@ This includes:
     Bus routes (collection of stops) 
     Schedules ( when bus on route arrives at a stop) 
 
-Transit Agency:
-
-    Organization that provides public transportation services to a region. An agency can serve multiple cities at a time,  and a city may be served by multiple agencies. 
-
+Transit Agency: Organization that provides public transportation services to a region. An agency can serve multiple cities at a time,  and a city may be served by multiple agencies.
 Wait time: also called headway, wait time describes the average amount of time that transit riders will spend waiting for a bus to arrive at their stop on a route. 
 
 
@@ -27,25 +24,21 @@ Developer Guide:
 
     Objective
     The goal of this tool is to identify regions of a city where 'frequent' transit is available.
-    Use Cases
+    Use Case
     System Architecture
-        The tool is a Shiny application, built using R. Currently, it's being hosted for free on the Shiny App server
-        Tools & Packages
-            tidytransit is an R package for analyzing transit feeds.  
-            dplyr: easy data manipulation in R
-        Modules
+    The tool is a Shiny application, built using R. Currently, it's being hosted for free on the Shiny App serve
+    Tools & Packages
+    tidytransit is an R package for analyzing transit feeds.
+    dplyr: easy data manipulation in R
+    Modules
     Transit Feed overview
     The General Transit Feed Specification (GTFS) is a data specification that allows public transit agencies to publish their transit data in a format that can be consumed by a wide variety of software applications. Today, the GTFS data format is used by thousands of public transport providers. - from GTS.org
-
-
-Analysis
-Bugs and limitations
-Software Testing
-User Testing
-      * Method
-      * Results
-      * Recommendations
-Update Log
-Glossary
-
-
+    Analysis
+    Bugs and limitations
+    Software Testing
+    User Testing
+    * Method
+    * Results
+    * Recommendations
+    Update Log
+    Glossary
