@@ -26,7 +26,7 @@ Developer Guide:
     The goal of this tool is to identify regions of a city where 'frequent' transit is available.
     Use Case
     System Architecture
-    The tool is a Shiny application, built using R. Currently, it's being hosted for free on the Shiny App serve
+    The tool is a Shiny application, built using R. Currently, it's being hosted for free on the Shiny App server
     Tools & Packages
     tidytransit is an R package for analyzing transit feeds.
     dplyr: easy data manipulation in R
