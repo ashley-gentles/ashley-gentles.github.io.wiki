@@ -1,4 +1,6 @@
 Welcome to the TransitMaps wiki!
+
+[POSTER](https://docs.google.com/presentation/d/1PAJn3t6FFFgNGKcUE73Ju4Q3Pyr4zp-yupOvuB5gRig/edit?usp=sharing)
 Activity Log:
 ### April 12 
 Code:
