@@ -21,3 +21,5 @@ Caching / persistent data storage-> must be done using external service, not nat
 
 Goals: organize project repo + good documentation, with example [here](https://github.com/daattali/ddpcr)
 https://shiny.rstudio.com/articles/plot-caching.html
+
+[explanation of trips in GTFS feeds](https://stackoverflow.com/questions/29759088/draw-routes-with-leaflet-from-gtfs-data)
