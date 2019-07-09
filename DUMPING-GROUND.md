@@ -1,5 +1,11 @@
 Tutorials, important info, other relevant links.
-
+Error Log:
+Error: no applicable method for 'left_join' applied to an object of class "NULL"
+on Analysis inputs [Houston, Saturday, Sunday, 0, 2] (midnight to 2am)
+essentially need to add error handling for when the analysis process yields no results
+why it yields no results is unknown
+hopefully adding the error handling will help me figure that out
+may reach out to tidytransit creators for help if necessary 
 * [Logging errors/ debugging Shiny applications](https://shiny.rstudio.com/articles/debugging.html)
 * [Caching / shared data between Shiny app instances](https://shiny.rstudio.com/articles/persistent-data-storage.html)
 * [Working with spatial data in R](https://geocompr.robinlovelace.net/adv-map.html)`
